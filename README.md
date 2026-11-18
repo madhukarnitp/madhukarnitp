@@ -4,7 +4,7 @@
 <h1 align="center">Hi 👋, I'm Madhukar Kumar</h1>
 
 <h3 align="center">
-  A Computer Science Undergraduate | Developer | Problem Solver
+  Full Stack Developer
 </h3>
 
 <p align="center">
